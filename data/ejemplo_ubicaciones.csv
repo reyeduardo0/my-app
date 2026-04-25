@@ -1,0 +1,11 @@
+codigo,estado,familia,ocupacion,capacidad
+SU-01-01-01-01,vacia,,0,
+SU-01-01-01-02,ocupada,FAMILIA_A,1,
+SU-01-01-01-03,vacia,,0,
+SU-01-02-01-02,ocupada,FAMILIA_B,1,
+EST-05-03-02-04,ocupada,FAMILIA_C,1,1
+EST-05-03-03-04,vacia,,0,1
+EST-12-01-01-01,vacia,,0,1
+EST-13-01-01-01,bloqueada,,0,1
+EST-14-01-01-01,inhabilitada,,0,1
+EST-15-01-01-01,vacia,,0,1
